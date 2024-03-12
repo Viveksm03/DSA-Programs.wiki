@@ -274,3 +274,92 @@ int main()
 	return 0; 
 
 }
+## Fibonacci Series:
+#include<stdio.h>
+int main() {
+    int n, first = 0, second = 1, next, i;
+    printf("Enter the number of terms: ");
+    scanf("%d", &n);
+    printf("Fibonacci Series: ");
+    for (i = 0; i < n; i++) {
+        printf("%d, ", first);
+        next = first + second;
+        first = second;
+        second = next;
+    }
+    return 0;
+}
+
+## Palindrome Checker:
+#include<stdio.h>
+#include<string.h>
+int main() {
+    char str[100];
+    int i, len, flag = 0;
+    printf("Enter a string: ");
+    gets(str);
+    len = strlen(str);
+    for(i = 0; i < len; i++) {
+        if(str[i] != str[len - i - 1]) {
+            flag = 1;
+            break;
+        }
+    }
+    if(flag == 0)
+        printf("%s is a palindrome.\n", str);
+    else
+        printf("%s is not a palindrome.\n", str);
+    return 0;
+}
+## Array Reversal:
+#include<stdio.h>
+int main() {
+    int n, arr[100], i;
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+    printf("Enter %d elements: ", n);
+    for(i = 0; i < n; i++)
+        scanf("%d", &arr[i]);
+    printf("Reversed array: ");
+    for(i = n-1; i >= 0; i--)
+        printf("%d ", arr[i]);
+    return 0;
+}
+## Matrix Multiplication:
+#include<stdio.h>
+int main() {
+    int m, n, p, q, c, d, k, sum = 0;
+    int first[10][10], second[10][10], multiply[10][10];
+    printf("Enter the number of rows and columns of first matrix: ");
+    scanf("%d%d", &m, &n);
+    printf("Enter the elements of first matrix:\n");
+    for (c = 0; c < m; c++)
+        for (d = 0; d < n; d++)
+            scanf("%d", &first[c][d]);
+    printf("Enter the number of rows and columns of second matrix: ");
+    scanf("%d%d", &p, &q);
+    if (n != p)
+        printf("The matrices can't be multiplied with each other.\n");
+    else {
+        printf("Enter the elements of second matrix:\n");
+        for (c = 0; c < p; c++)
+            for (d = 0; d < q; d++)
+                scanf("%d", &second[c][d]);
+        for (c = 0; c < m; c++) {
+            for (d = 0; d < q; d++) {
+                for (k = 0; k < p; k++) {
+                    sum = sum + first[c][k]*second[k][d];
+                }
+                multiply[c][d] = sum;
+                sum = 0;
+            }
+        }
+        printf("Product of entered matrices:\n");
+        for (c = 0; c < m; c++) {
+            for (d = 0; d < q; d++)
+                printf("%d ", multiply[c][d]);
+            printf("\n");
+        }
+    }
+    return 0;
+}
