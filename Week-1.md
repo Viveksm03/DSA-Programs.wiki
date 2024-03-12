@@ -1,1 +1,47 @@
+// Program to check given number as positive negative zero
+#include <stdio.h> 
 
+int main() 
+{ 
+	int A; 
+
+	printf("Enter the number A: "); 
+	scanf("%d", &A); 
+
+	if (A > 0) 
+		printf("%d is positive.", A); 
+	else if (A < 0) 
+		printf("%d is negative.", A); 
+	else if (A == 0) 
+		printf("%d is zero.", A); 
+
+	return 0; 
+} 
+// C program to check given number is armstrong number or not using Sum 
+#include <stdio.h>
+
+// Driver code
+int main()
+{
+	int n = 153;
+	int temp = n;
+	int p = 0;
+
+	// Calculating the sum of individual digits
+	while (n > 0) {
+		int rem = n % 10;
+		p = (p) + (rem * rem * rem);
+		n = n / 10;
+	}
+
+	// Condition to check whether the
+	// value of P equals to user input
+	// or not.
+	if (temp == p) {
+		printf("Yes. It is Armstrong No.");
+	}
+	else {
+		printf("No. It is not an Armstrong No.");
+	}
+	return 0;
+}
