@@ -1,4 +1,4 @@
-### // Program to check given number as positive negative zero
+## Program to check given number as positive negative zero
 
 
 #include <stdio.h> 
@@ -21,7 +21,7 @@ int main()
 	return 0; 
 } 
 
-### // C program to check given 3 digit number is armstrong number or not using Sum 
+## C program to check given 3 digit number is armstrong number or not using Sum 
 #include <stdio.h>
 
 
@@ -50,7 +50,7 @@ int main()
 	return 0;
 }
 
-### C program to check if a given year is leap year or not 
+## C program to check if a given year is leap year or not 
 
 
 #include <stdbool.h> 
@@ -79,7 +79,7 @@ int main()
 	} 
 	return 0; 
 }
-### // C program to find factorial of given number
+## C program to find factorial of given number
 #include <stdio.h>
 
 
