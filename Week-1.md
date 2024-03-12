@@ -189,3 +189,88 @@ int main()
 
 }
 
+## C program to add two matrix 
+#include <stdio.h> 
+#define N 4 
+
+// This function adds A[][] and B[][], 
+// and stores the result in C[][] 
+void add(int A[][N], int B[][N], int C[][N]) 
+{
+ 
+	int i, j; 
+	for (i = 0; i < N; i++) 
+		for (j = 0; j < N; j++) 
+			C[i][j] = A[i][j] + B[i][j]; 
+
+} 
+
+ 
+void printmatrix(int D[][N]) 
+{
+ 
+	int i, j; 
+	for (i = 0; i < N; i++) { 
+		for (j = 0; j < N; j++) 
+			printf("%d ", D[i][j]); 
+		printf("\n"); 
+	}
+ 
+} 
+
+ 
+int main() 
+{ 
+
+	int A[N][N] = { { 1, 1, 1, 1 }, 
+					{ 2, 2, 2, 2 }, 
+					{ 3, 3, 3, 3 }, 
+					{ 4, 4, 4, 4 } }; 
+
+	int B[N][N] = { { 1, 1, 1, 1 }, 
+					{ 2, 2, 2, 2 }, 
+					{ 3, 3, 3, 3 }, 
+					{ 4, 4, 4, 4 } }; 
+
+	 
+	int C[N][N]; 
+	int i, j; 
+
+	printf("Matrix A is \n"); 
+	printmatrix(A); 
+
+	printf("Matrix B is \n"); 
+	printmatrix(B); 
+
+	add(A, B, C); 
+
+	printf("Result matrix is \n"); 
+	printmatrix(C); 
+
+	return 0; 
+}
+
+## C program to add two numbers 
+#include <stdio.h> 
+
+int main() 
+{ 
+
+	int A, B, sum = 0; 
+
+	// Ask user to enter the two numbers 
+	printf("Enter two numbers A and B : \n"); 
+
+	// Read two numbers from the user || A = 2, B = 3 
+	scanf("%d%d", &A, &B); 
+
+	// Calculate the addition of A and B 
+	// using '+' operator 
+	sum = A + B; 
+
+	// Print the sum 
+	printf("Sum of A and B is: %d", sum); 
+
+	return 0; 
+
+}
