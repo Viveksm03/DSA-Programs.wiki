@@ -165,4 +165,27 @@ int main()
 
 }
 
+##  program to print 2D array 
+#include <stdio.h>
+const int M = 3;
+const int N = 3;
+
+void disp(int arr[3][3])
+{
+
+	int i, j;
+	for (i = 0; i < M; i++)
+	for (j = 0; j < N; j++)
+		printf("%d ", arr[i][j]);
+
+}
+
+int main()
+{
+
+	int arr[3][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}};
+	disp(arr);
+	return 0;
+
+}
 
