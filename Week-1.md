@@ -763,3 +763,104 @@ int main() {
     return 0; 
 
 }
+## Find LCM (Least Common Multiple):
+
+#include<stdio.h>
+int lcm(int a, int b) {
+
+    int max = (a > b) ? a : b;
+    while (1) {
+        if (max % a == 0 && max % b == 0)
+            return max;
+        max++;
+    }
+
+}
+int main() { 
+
+    int num1, num2;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &num1, &num2);
+    printf("LCM of %d and %d is %d\n", num1, num2, lcm(num1, num2));
+    return 0;
+
+}
+
+## Calculate Area of a Circle:
+
+#include<stdio.h>
+#define PI 3.14159
+float areaOfCircle(float radius) {
+
+    return PI * radius * radius;
+
+}
+int main() {
+
+    float radius;
+    printf("Enter radius of the circle: ");
+    scanf("%f", &radius);
+    printf("Area of the circle: %.2f\n", areaOfCircle(radius));
+    return 0;
+
+}
+## Program to Print Alphabets From A to Z Using Loop
+// C Program to display alphabets using ASCII values
+#include <stdio.h>
+
+int main()
+{
+
+	int i;
+	printf("Alphabets from (A-Z) are:\n");
+
+	// ASCII value of A=65 and Z=90
+	for (i = 65; i <= 90; i++) {
+		// Integer i with %c will be converted to character
+		// before printing.%c will takes its equivalent
+		// character value
+		printf("%c ", i);
+	}
+
+	printf("\nAlphabets from (a-z) are:\n");
+
+	// ASCII value of a=97 and z=122
+	for (i = 97; i <= 122; i++) {
+		// Integer i with %c will be converted to character
+		// before printing.%c will takes its equivalent
+		// character value
+		printf("%c ", i);
+	}
+
+	return 0;
+
+}
+
+## Comparision of two strings
+
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+
+    char str1[100], str2[100];
+
+    printf("Enter the first string: ");
+    gets(str1);
+
+    printf("Enter the second string: ");
+    gets(str2);
+
+    // Using strcmp() function to compare strings
+    int result = strcmp(str1, str2);
+
+    if (result == 0)
+        printf("The strings are equal.\n");
+    else if (result < 0)
+        printf("The first string is lexicographically smaller than the second string.\n");
+    else
+        printf("The first string is lexicographically greater than the second string.\n");
+
+    return 0;
+
+}
