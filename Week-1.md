@@ -376,3 +376,66 @@ int main() {
 
 
 }
+## Bubble Sort:
+
+#include<stdio.h>
+void bubbleSort(int arr[], int n) {
+    int i, j, temp;
+    for (i = 0; i < n-1; i++) {
+        for (j = 0; j < n-i-1; j++) {
+            if (arr[j] > arr[j+1]) {
+                temp = arr[j];
+                arr[j] = arr[j+1];
+                arr[j+1] = temp;
+            }
+        }
+    }
+}
+int main() 
+{
+
+    int arr[100], n, i;
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+    printf("Enter %d elements: ", n);
+    for (i = 0; i < n; i++)
+        scanf("%d", &arr[i]);
+    bubbleSort(arr, n);
+    printf("Sorted array: ");
+    for (i = 0; i < n; i++)
+        printf("%d ", arr[i]);
+    return 0;
+
+}
+## Binary Search:
+#include<stdio.h>
+int binarySearch(int arr[], int low, int high, int key) {
+    if (high >= low) {
+        int mid = low + (high - low) / 2;
+        if (arr[mid] == key)
+            return mid;
+        if (arr[mid] > key)
+            return binarySearch(arr, low, mid - 1, key);
+        return binarySearch(arr, mid + 1, high, key);
+    }
+    return -1;
+}
+int main() 
+{
+
+    int arr[100], n, key, index;
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+    printf("Enter %d elements in sorted order: ", n);
+    for (int i = 0; i < n; i++)
+        scanf("%d", &arr[i]);
+    printf("Enter element to search: ");
+    scanf("%d", &key);
+    index = binarySearch(arr, 0, n - 1, key);
+    if (index != -1)
+        printf("Element found at index %d\n", index);
+    else
+        printf("Element not found.\n");
+    return 0;
+
+}
