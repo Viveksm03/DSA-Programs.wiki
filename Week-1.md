@@ -702,3 +702,64 @@ int main()
 	return 0;
 
 }
+## C Program to Calculate Sum of Natural Numbers
+
+// C Program to demonstrate 
+// Sum of Natural Numbers
+// using while loops
+
+#include <stdio.h>
+int main()
+{
+
+	int i, s = 0;
+	int n ;
+	i = 1;
+
+	scanf("%d",&n);
+	while (i <= n) {
+	
+		// adding natural numbers 
+		// up to given number n
+		s += i;
+		i++;
+	}
+	// printing the result
+	printf("Sum = %d", s);
+	return 0;
+
+}
+## String Concatenation:
+
+#include<stdio.h>
+#include<string.h>
+int main() {
+
+    char str1[100], str2[100];
+    printf("Enter the first string: ");
+    gets(str1);
+    printf("Enter the second string: ");
+    gets(str2);
+    strcat(str1, str2);
+    printf("Concatenated string: %s\n", str1);
+    return 0;
+
+}
+
+## String Reversal:
+#include<stdio.h>
+#include<string.h>
+int main() { 
+
+    char str[100];
+    printf("Enter a string: ");
+    gets(str);
+    int length = strlen(str);
+    printf("Reversed string: ");
+    for (int i = length - 1; i >= 0; i--) {
+        printf("%c", str[i]);
+    }
+    printf("\n");
+    return 0; 
+
+}
