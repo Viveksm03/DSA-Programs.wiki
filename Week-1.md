@@ -439,3 +439,175 @@ int main()
     return 0;
 
 }
+## Linear Search:
+#include<stdio.h>
+int linearSearch(int arr[], int n, int key) {
+    for (int i = 0; i < n; i++) {
+        if (arr[i] == key)
+            return i;
+    }
+    return -1;
+}
+int main() 
+{
+
+    int arr[100], n, key, index;
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+    printf("Enter %d elements: ", n);
+    for (int i = 0; i < n; i++)
+        scanf("%d", &arr[i]);
+    printf("Enter element to search: ");
+    scanf("%d", &key);
+    index = linearSearch(arr, n, key);
+    if (index != -1)
+        printf("Element found at index %d\n", index);
+    else
+        printf("Element not found.\n");
+    return 0;
+
+}
+## Linked List Implementation:
+#include<stdio.h>
+#include<stdlib.h>
+struct Node {
+    int data;
+    struct Node *next;
+};
+void insertAtBeginning(struct Node **head, int data) {
+
+    struct Node *newNode = (struct Node*)malloc(sizeof(struct Node));
+    newNode->data = data;
+    newNode->next = *head;
+    *head = newNode;
+
+}
+void displayList(struct Node *head) {
+
+    struct Node *temp = head;
+    printf("Linked List: ");
+    while (temp != NULL) {
+        printf("%d -> ", temp->data);
+        temp = temp->next;
+    }
+    printf("NULL\n");
+
+}
+int main() {
+
+    struct Node *head = NULL;
+    insertAtBeginning(&head, 3);
+    insertAtBeginning(&head, 2);
+    insertAtBeginning(&head, 1);
+    displayList(head);
+    return 0;
+
+}
+## Stack Implementation:
+#include<stdio.h>
+#define MAX_SIZE 100
+int stack[MAX_SIZE];
+int top = -1;
+void push(int data) {
+
+    if (top == MAX_SIZE - 1) {
+        printf("Stack Overflow\n");
+        return;
+    }
+    stack[++top] = data;
+
+}
+int pop() {
+
+    if (top == -1) {
+        printf("Stack Underflow\n");
+        return -1;
+    }
+    return stack[top--];
+
+}
+int peek() {
+
+    if (top == -1) {
+        printf("Stack is empty\n");
+        return -1;
+    }
+    return stack[top];
+
+}
+int isEmpty() {
+
+    return top == -1;
+
+}
+int isFull() {
+
+    return top == MAX_SIZE - 1;
+
+}
+int main() {
+
+    push(1);
+    push(2);
+    push(3);
+    printf("Element popped: %d\n", pop());
+    printf("Top element: %d\n", peek());
+    return 0;
+
+}
+## Queue Implementation:
+c
+Copy code
+#include<stdio.h>
+#define MAX_SIZE 100
+int queue[MAX_SIZE];
+int front = -1, rear = -1;
+void enqueue(int data) {
+
+    if (rear == MAX_SIZE - 1) {
+        printf("Queue Overflow\n");
+        return;
+    }
+    if (front == -1)
+        front = 0;
+    queue[++rear] = data;
+
+}
+int dequeue() {
+
+    if (front == -1 || front > rear) {
+        printf("Queue Underflow\n");
+        return -1;
+    }
+    return queue[front++];
+
+}
+int peek() {
+
+    if (front == -1 || front > rear) {
+        printf("Queue is empty\n");
+        return -1;
+    }
+    return queue[front];
+
+}
+int isEmpty() {
+
+    return front == -1 || front > rear;
+
+}
+int isFull() {
+
+    return rear == MAX_SIZE - 1;
+
+}
+int main() {
+
+    enqueue(1);
+    enqueue(2);
+    enqueue(3);
+    printf("Element dequeued: %d\n", dequeue());
+    printf("Front element: %d\n", peek());
+    return 0;
+
+}
