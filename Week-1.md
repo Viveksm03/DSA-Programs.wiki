@@ -276,7 +276,9 @@ int main()
 }
 ## Fibonacci Series:
 #include<stdio.h>
-int main() {
+int main()
+ {
+
     int n, first = 0, second = 1, next, i;
     printf("Enter the number of terms: ");
     scanf("%d", &n);
@@ -288,12 +290,15 @@ int main() {
         second = next;
     }
     return 0;
+
 }
 
 ## Palindrome Checker:
 #include<stdio.h>
 #include<string.h>
-int main() {
+int main() 
+{
+
     char str[100];
     int i, len, flag = 0;
     printf("Enter a string: ");
@@ -310,10 +315,13 @@ int main() {
     else
         printf("%s is not a palindrome.\n", str);
     return 0;
+
 }
 ## Array Reversal:
 #include<stdio.h>
-int main() {
+int main() 
+{
+
     int n, arr[100], i;
     printf("Enter number of elements: ");
     scanf("%d", &n);
@@ -324,10 +332,13 @@ int main() {
     for(i = n-1; i >= 0; i--)
         printf("%d ", arr[i]);
     return 0;
+
 }
 ## Matrix Multiplication:
 #include<stdio.h>
 int main() {
+
+
     int m, n, p, q, c, d, k, sum = 0;
     int first[10][10], second[10][10], multiply[10][10];
     printf("Enter the number of rows and columns of first matrix: ");
@@ -362,4 +373,6 @@ int main() {
         }
     }
     return 0;
+
+
 }
