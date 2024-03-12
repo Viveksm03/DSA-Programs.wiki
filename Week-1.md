@@ -658,3 +658,47 @@ int main()
 
 } 
 
+## C Program For Compound Interest
+
+#include <stdio.h> 
+
+
+#include<math.h> 
+
+
+int main() 
+{ 
+
+// Principal amount 
+double principal = 10000; 
+
+// Annual rate of interest 
+double rate = 5; 
+
+// Time 
+double time = 2; 
+
+// Calculating compound Interest 
+double Amount = principal * 
+				((pow((1 + rate / 100), 
+					time))); 
+double CI = Amount - principal; 
+
+printf("Compound Interest is : %lf",CI); 
+return 0; 
+
+} 
+## C Program To Find Area And Perimeter of Rectangle
+// C program to demonstrate the
+// area and perimeter of rectangle
+#include <stdio.h>
+
+int main()
+{
+
+	int l = 10, b = 10;
+	printf("Area of rectangle is : %d", l * b);
+	printf("\nPerimeter of rectangle is : %d", 2 * (l + b));
+	return 0;
+
+}
